@@ -1,0 +1,23 @@
+base:
+  data:
+    symbol: DEUIDXEUR
+    bars_dir: dax_backtest/data/bars
+    bar: 1m
+  strategy:
+    name: regime_rsi
+  risk:
+    atr_len: 14
+    atr_stop: 3.0
+  execution:
+    slippage_points: 0.0
+    commission_per_trade: 0.0
+  start: 2012-01-01
+  end: 2013-12-31
+  initial_equity: 100000
+grid:
+  strategy.regime_len: [150, 200, 250, 300]
+  strategy.rsi_len: [2, 3, 5, 7]
+  strategy.rsi_entry: [10, 15, 20]
+  strategy.rsi_exit: [50, 60]
+  risk.atr_len: [14]
+  risk.atr_stop: [2.0, 3.0, 4.0]
